@@ -1,5 +1,11 @@
 # Repair
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-repair — From the model number on the appliance to its repair guide and its parts, and whether this is a repair to attempt." width="100%">
+</p>
+<!-- visual:end -->
+
 Right-to-repair guides and part sources for your appliance — **for your exact model**, with a verdict on
 every guide.
 
