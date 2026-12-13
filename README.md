@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-repair — From the model number on the appliance to its repair guide and its parts, and whether this is a repair to attempt." width="100%">
+  <img src="assets/readme/card.svg" alt="app-repair: From the model number on the appliance to its repair guide and its parts, and whether this is a repair to attempt." width="100%">
 </p>
 <!-- visual:end -->
 
